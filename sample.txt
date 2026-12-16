@@ -1,0 +1,2 @@
+This is a sample confidential note.
+Bank PIN: 0000 (demo only - not a real secret)
